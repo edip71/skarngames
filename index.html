@@ -1,18 +1,161 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" class="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Skarn Games</title>
-<style>
-  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto;
-         padding: 32px 20px 64px; line-height: 1.6; color: #2a2438; background: #faf8fc; }
-  a { color: #6a3a9a; }
-</style>
+<title>Skarn Games · Kudret Atlayışı / Ascent of Might</title>
+<meta name="description" content="Skarn Games, Türkiye'den bağımsız bir oyun stüdyosu. İlk oyunumuz Kudret Atlayışı (Ascent of Might) yakında Google Play'de.">
+<meta property="og:title" content="Skarn Games · Ascent of Might">
+<meta property="og:description" content="An independent game studio from Türkiye. Our first game, Ascent of Might, is coming soon to Google Play.">
+<meta property="og:image" content="https://edip71.github.io/skarngames/assets/img/kudret-banner.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#120d0c">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/skarn-s-32.png">
+<link rel="apple-touch-icon" href="assets/img/skarn-s-180.png">
+<link rel="preload" href="assets/fonts/Cinzel.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>
+  // Dil: tarayıcı Türkçe ise Türkçe, değilse İngilizce. Seçim kaydedilmez (çerez yok).
+  if (!(navigator.language || "").toLowerCase().startsWith("tr")) {
+    document.documentElement.className = "en"; document.documentElement.lang = "en";
+  }
+</script>
 </head>
 <body>
-<h1>Skarn Games</h1>
-<p>Kudret Atlayışı (Ascent of Might): <a href="kudret-atlayisi/">Gizlilik Politikası · Privacy Policy</a></p>
-<p>İletişim · Contact: <a href="mailto:skarngames.media@outlook.com">skarngames.media@outlook.com</a></p>
+
+<header class="ust" id="ust">
+  <a class="marka" href="#"><img src="assets/img/skarn-s-180.png" alt=""><span>SKARN GAMES</span></a>
+  <nav>
+    <a href="#oyun"><span class="tr">Kudret Atlayışı</span><span class="en">Ascent of Might</span></a>
+    <a href="#studyo"><span class="tr">Stüdyo</span><span class="en">Studio</span></a>
+    <a href="https://www.youtube.com/@SkarnGamesOfficial" target="_blank" rel="noopener">YouTube</a>
+  </nav>
+  <div class="dil" role="group" aria-label="Dil / Language">
+    <button type="button" data-dil="tr">TR</button><button type="button" data-dil="en">EN</button>
+  </div>
+</header>
+
+<!-- ======================================================= GİRİŞ -->
+<section class="giris">
+  <div class="giris-ic">
+    <h1><img src="assets/img/skarn-logo.png" alt="Skarn Games" width="1400" height="563"></h1>
+    <p class="soz">
+      <span class="tr">Magmanın taşla buluştuğu yerde doğan oyunlar.</span>
+      <span class="en">Games forged where magma meets stone.</span>
+    </p>
+    <div class="dugmeler">
+      <a class="dugme kor" href="#oyun"><span class="tr">İlk oyunumuzu keşfet</span><span class="en">Discover our first game</span></a>
+      <a class="dugme cerceve" href="https://www.youtube.com/@SkarnGamesOfficial" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg>
+        <span class="tr">Fragmanı izle</span><span class="en">Watch the trailer</span>
+      </a>
+    </div>
+  </div>
+  <a class="asagi" href="#oyun" aria-label="Aşağı / Scroll down"></a>
+</section>
+
+<!-- ======================================================= OYUN -->
+<section class="oyun" id="oyun">
+  <div class="oyun-ust">
+    <div class="cerceveli">
+      <img class="tr" src="assets/img/kudret-anahtar-tr.jpg" alt="Kudret Atlayışı" width="1920" height="1080">
+      <img class="en" src="assets/img/kudret-anahtar-en.jpg" alt="Ascent of Might" width="1920" height="1080">
+    </div>
+    <div>
+      <span class="etiket"><span class="tr">Yakında</span><span class="en">Coming soon</span></span>
+      <h2 class="tr">Kudret <span class="ikinci">Atlayışı</span></h2>
+      <h2 class="en">Ascent <span class="ikinci">of Might</span></h2>
+      <p class="alt-ad"><span class="tr">İngilizce adıyla Ascent of Might</span><span class="en">Kudret Atlayışı in Turkish</span></p>
+      <p class="ozet">
+        <span class="tr">Nefesini tut ve bırak. Tek parmağınla güç topla, kayadan kayaya sıçra. Gücün tam doruktayken bırakırsan Kudret Sıçrayışı'yla gökyüzüne fırlarsın.</span>
+        <span class="en">Hold your breath and let go. Charge your might with one finger and leap from rock to rock. Release at the perfect moment for a Might Jump and soar into the sky.</span>
+      </p>
+      <div class="dugmeler" style="justify-content:flex-start">
+        <a class="dugme mercan" href="https://www.youtube.com/@SkarnGamesOfficial" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+          <span class="tr">Fragman</span><span class="en">Trailer</span>
+        </a>
+        <span class="dugme yakinda">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16-9.4c.4-.2.4-.8 0-1.1L4.9 2c-.4-.2-.9.1-.9.6z"/></svg>
+          <span><small class="tr">Yakında</small><small class="en">Coming soon to</small><b>Google Play</b></span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <div class="ozellikler">
+    <div class="ozellik"><div class="sayi">10</div>
+      <h3 class="tr">Eşsiz dağ</h3><h3 class="en">Unique mountains</h3>
+      <p class="tr">Çöl kanyonlarından ay tozuna. Her dağın kendi müziği, havası ve tuzakları var.</p>
+      <p class="en">From desert canyons to moon dust, each with its own music, mood and dangers.</p></div>
+    <div class="ozellik"><div class="sayi">14</div>
+      <h3 class="tr">Kostüm</h3><h3 class="en">Outfits</h3>
+      <p class="tr">Her dağın zirvesinde seni yeni bir kostüm bekliyor.</p>
+      <p class="en">A new outfit waits at the top of every mountain.</p></div>
+    <div class="ozellik"><div class="sayi">1</div>
+      <h3 class="tr">Parmak yeter</h3><h3 class="en">Finger is enough</h3>
+      <p class="tr">Basılı tut, geri çek, bırak. Öğrenmesi saniyeler, ustalaşması zirveler sürer.</p>
+      <p class="en">Hold, pull back, release. Seconds to learn, summits to master.</p></div>
+    <div class="ozellik"><div class="sayi">0</div>
+      <h3 class="tr">Zorla reklam</h3><h3 class="en">Forced ads</h3>
+      <p class="tr">Oyunun arasına zorla reklam girmez. İnternetsiz de oynanır.</p>
+      <p class="en">No ads forced between your climbs. Plays offline, too.</p></div>
+  </div>
+
+  <h2 class="bolum-baslik"><span class="tr">Oyundan kareler</span><span class="en">Screenshots</span></h2>
+  <div class="ekranlar tr">
+    <img src="assets/img/ekran-tr-1.jpg" alt="" loading="lazy" width="600" height="1067"><img src="assets/img/ekran-tr-2.jpg" alt="" loading="lazy" width="600" height="1067"><img src="assets/img/ekran-tr-3.jpg" alt="" loading="lazy" width="600" height="1067"><img src="assets/img/ekran-tr-4.jpg" alt="" loading="lazy" width="600" height="1067"><img src="assets/img/ekran-tr-5.jpg" alt="" loading="lazy" width="600" height="1067"><img src="assets/img/ekran-tr-6.jpg" alt="" loading="lazy" width="600" height="1067"><img src="assets/img/ekran-tr-7.jpg" alt="" loading="lazy" width="600" height="1067">
+  </div>
+  <div class="ekranlar en">
+    <img src="assets/img/ekran-en-1.jpg" alt="" loading="lazy" width="600" height="1067"><img src="assets/img/ekran-en-2.jpg" alt="" loading="lazy" width="600" height="1067"><img src="assets/img/ekran-en-3.jpg" alt="" loading="lazy" width="600" height="1067"><img src="assets/img/ekran-en-4.jpg" alt="" loading="lazy" width="600" height="1067"><img src="assets/img/ekran-en-5.jpg" alt="" loading="lazy" width="600" height="1067"><img src="assets/img/ekran-en-6.jpg" alt="" loading="lazy" width="600" height="1067"><img src="assets/img/ekran-en-7.jpg" alt="" loading="lazy" width="600" height="1067">
+  </div>
+
+  <h2 class="bolum-baslik"><span class="tr">Kimi giyeceksin?</span><span class="en">Who will you wear?</span></h2>
+  <div class="kostumler">
+    <div class="kostum-sira">
+      <img src="assets/img/kostum-00.png" alt="" loading="lazy"><img src="assets/img/kostum-01.png" alt="" loading="lazy"><img src="assets/img/kostum-02.png" alt="" loading="lazy"><img src="assets/img/kostum-03.png" alt="" loading="lazy"><img src="assets/img/kostum-04.png" alt="" loading="lazy"><img src="assets/img/kostum-05.png" alt="" loading="lazy"><img src="assets/img/kostum-06.png" alt="" loading="lazy"><img src="assets/img/kostum-07.png" alt="" loading="lazy"><img src="assets/img/kostum-08.png" alt="" loading="lazy"><img src="assets/img/kostum-09.png" alt="" loading="lazy"><img src="assets/img/kostum-10.png" alt="" loading="lazy"><img src="assets/img/kostum-11.png" alt="" loading="lazy"><img src="assets/img/kostum-12.png" alt="" loading="lazy"><img src="assets/img/kostum-13.png" alt="" loading="lazy">
+    </div>
+  </div>
+  <svg class="sirt" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#120d0c" d="M0 70 L90 40 L170 78 L260 22 L350 64 L430 36 L520 84 L610 30 L700 70 L790 18 L880 66 L960 42 L1050 80 L1140 28 L1230 68 L1320 38 L1440 72 L1440 120 L0 120 Z"/>
+  </svg>
+</section>
+
+<!-- ======================================================= STÜDYO -->
+<section class="studyo" id="studyo">
+  <div class="studyo-ic">
+    <div class="ayrac"><img src="assets/img/skarn-s-180.png" alt=""></div>
+    <h2><span class="tr">Skarn nedir?</span><span class="en">What is Skarn?</span></h2>
+    <p class="tr">Skarn, magmanın taşla buluştuğu yerde doğan kayanın adı. Biz de oyunlarımızı öyle yapıyoruz: sabırla, ateşle, elde dövülmüş gibi. Skarn Games, Türkiye'den bağımsız bir oyun stüdyosu. Her ayrıntıya özen gösteren, oyuncuya saygı duyan oyunlar yapmak için buradayız.</p>
+    <p class="en">Skarn is the rock born where magma meets stone, and that's how we make our games: patiently, with fire, forged by hand. Skarn Games is an independent game studio from Türkiye, here to make games that care about every detail and respect the player.</p>
+    <div class="iletisim">
+      <a class="dugme kor" href="mailto:skarngames.media@outlook.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.4 2L12 12.3 19.6 7H4.4zM20 8.6l-7.4 5.2a1 1 0 0 1-1.2 0L4 8.6V17h16V8.6z"/></svg>
+        skarngames.media@outlook.com
+      </a>
+      <a class="dugme cerceve" href="https://www.youtube.com/@SkarnGamesOfficial" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg>
+        @SkarnGamesOfficial
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="alt">
+  <span>© 2026 Skarn Games</span>
+  <nav>
+    <a href="kudret-atlayisi/"><span class="tr">Gizlilik Politikası (Kudret Atlayışı)</span><span class="en">Privacy Policy (Ascent of Might)</span></a>
+    <a href="mailto:skarngames.media@outlook.com"><span class="tr">İletişim</span><span class="en">Contact</span></a>
+  </nav>
+</footer>
+
+<script>
+  for (const b of document.querySelectorAll(".dil button")) {
+    b.addEventListener("click", () => { const d = b.dataset.dil; document.documentElement.className = d; document.documentElement.lang = d; });
+  }
+  const ust = document.getElementById("ust");
+  const dolu = () => ust.classList.toggle("dolu", scrollY > 40);
+  addEventListener("scroll", dolu, { passive: true }); dolu();
+</script>
 </body>
 </html>
